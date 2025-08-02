@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Filtro ATS</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Filtro ATS</h1>
+      <p>Cargá tu CV y descubrí con qué áreas es más compatible.</p>
+
+      <form id="cv-form">
+        <input type="file" id="cv-input" accept=".pdf,.doc,.docx" />
+        <select id="area-select">
+          <option value="">Seleccioná un área</option>
+          <option value="rrhh">Recursos Humanos</option>
+          <option value="admin">Administración</option>
+          <option value="ventas">Ventas</option>
+          <option value="it">Tecnología / IT</option>
+        </select>
+        <button type="submit">Analizar</button>
+      </form>
+
+      <div id="resultado"></div>
+    </div>
+  </body>
+</html>
